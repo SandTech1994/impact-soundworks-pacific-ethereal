@@ -69,3 +69,4 @@ Each Pacific Ethereal patch combines pad, texture, and atmosphere layers that yo
 Pacific Ethereal is a product of Impact Soundworks. Kontakt is a trademark of Native Instruments. Windows is a trademark of Microsoft Corporation. All names are used for identification only.
 
 <!-- m:659aeb7926 -->
+
